@@ -1,5 +1,5 @@
 // Généré par build.mjs : ne pas modifier.
-const CACHE = 'releve-palettes-602794d8b6a5';
+const CACHE = 'releve-palettes-79e25bb59c2a';
 const FICHIERS = ["./","./app.js","./fonts/Inter-Bold.otf","./fonts/Inter-Regular.otf","./fonts/Inter-SemiBold.otf","./icones/icone-180.png","./icones/icone-192.png","./icones/icone-512-masque.png","./icones/icone-512.png","./index.html","./manifest.webmanifest","./styles.css"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS)));
